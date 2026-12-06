@@ -82,7 +82,9 @@ def course_recommender(course_list):
 
 
 # connection to database
-connection = pymysql.connect(host= 'localhost', user='root', password='bhaveshk', db='cv')
+import os
+connection = pymysql.connect(host=os.getenv('DB_HOST', 'localhost'), user=os.getenv('DB_USER', 'root'),
+                             password=os.getenv('DB_PASSWORD', ''), db=os.getenv('DB_NAME', 'cv'))
 cursor = connection.cursor()
 
 def insert_data(name,email,res_score,timestamp,no_of_pages,reco_field,cand_level,skills,recommended_skills,courses):

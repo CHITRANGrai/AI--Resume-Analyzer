@@ -1,22 +1,18 @@
-
 # 🔍 AI Resume Analyzer
 
-This project is an AI-powered resume analyzer that uses natural language processing and machine learning techniques to evaluate resumes and provide feedback to job applicants.
+An AI-powered resume analyzer that uses natural language processing to evaluate resumes and give feedback to job applicants.
 
-
-
-
-
-
+> **Credit:** This project is based on the open-source
+> [AI-Resume-Analyzer](https://github.com/bhaveshk22/AI-Resume-Analyzer) by **Bhavesh Kabdwal**
+> ([@bhaveshk22](https://github.com/bhaveshk22)). The original design and code are his.
+> This repository is a copy used for learning and customisation. Please see the original repository for the
+> author's licence terms and latest version.
 
 ## Screenshots
 
-![Screenshot1](https://github.com/bhaveshk22/AI-Resume-Analyzer/assets/141263853/01bacdb1-8138-48ed-a9fa-bc33a3e0311e)              
+![Screenshot 1](Screenshot1.jpg)
 
-
-![Screenshot2](https://github.com/bhaveshk22/AI-Resume-Analyzer/assets/141263853/b5b38a05-9c95-41c5-b2b1-9a3a1a3a8f10)
-
-
+![Screenshot 2](Screenshot2.jpg)
 
 ## Features
 
@@ -36,64 +32,27 @@ This project is an AI-powered resume analyzer that uses natural language process
 - Extracting data from PDFs can be challenging and may require additional preprocessing steps
 - Recommending skills, videos, and lectures requires a deep understanding of the user's needs and interests.
 
-
 ## Getting Started
 
-Clone the project
+Install dependencies (the pinned `spacy==2.3.5` needs an older Python, around 3.7 to 3.8):
 
 ```bash
-  git clone https://link-to-project
+pip install -r requirements.txt
 ```
 
-Go to the project directory
+The app stores results in a MySQL database named `cv`. Set your own connection details instead of editing the code:
 
 ```bash
-  cd my-project
+export DB_HOST=localhost DB_USER=root DB_PASSWORD=your_password DB_NAME=cv
 ```
 
-Install dependencies
+Start the app:
 
 ```bash
-  pip install -r requirements.txt
+streamlit run App.py
 ```
-
-Start the server
-
-```bash
-  streamlit run App.py
-```
-
 
 ## Authors
 
-- [@bhavesh](https://github.com/bhaveshk22)
-
-
-# Hi, I'm Bhavesh! 👋
-
-
-## 🚀 About Me
-I'm a Full Stack Data Scientist
-
-
-## 🔗 Links
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavesh-kabdwal-6ba30a25b)
-
-
-## 🛠 Skills
-1. C, C++, Python
-2. SQL
-3. Machine Learning
-4. Deep Learning
-5. Data Science
-
-
-## Summary of My Journey
-👩‍💻 I'm currently a student
-
-🧠 Btech Computer Science
-
-💬 more details loading
-
-![Logo](https://github-readme-stats.vercel.app/api?username=bhaveshk22&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515)
-
+- Original author: [@bhaveshk22](https://github.com/bhaveshk22) (Bhavesh Kabdwal)
+- Copied and maintained for learning by [@CHITRANGrai](https://github.com/CHITRANGrai)
